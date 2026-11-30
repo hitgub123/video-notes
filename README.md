@@ -12,6 +12,7 @@
 | 2026-11-15 | [Kimi 创始人杨植麟访谈：聚焦生产力、长上下文与「长推理」](notes/2026-11-15-kimi-founder-yang-zhilin.md) | https://x.com/maarcoofdezz/status/2121579984682692707 | 英语（中文字幕） |
 | 2026-11-19 | [「Google 2 小时 Harness 课」病毒帖核查：拼接搬运与真实出处](notes/2026-11-19-google-harness-engineering-viral-post.md) | https://x.com/robiartec/status/2123055373737148722 | 英语（核查笔记，无字幕） |
 | 2026-11-24 | [「Karpathy 点破 Agent 最大坑在 Harness」病毒帖核查：2023 年旧讲话与伪造引文](notes/2026-11-24-karpathy-harness-viral-post.md) | https://x.com/rchen1386/status/2124465845284008268 | 英语（中文字幕） |
+| 2026-11-29 | [「Anthropic 揭露 top1% 用 AI 法」病毒帖核查：底料真实、标题与口径造假](notes/2026-11-29-anthropic-claude-usage-viral-post.md) | https://x.com/RingoDontpanic/status/2126685674372010068 | 中文（核查笔记，无字幕） |
 
 ## 课程系列：Stanford CS146S《The Modern Software Developer》（Fall 2025）
 
